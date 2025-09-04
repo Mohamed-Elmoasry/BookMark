@@ -1,0 +1,39 @@
+
+body{
+    background-color: antiquewhite;
+}
+
+.Bookmarker h2{
+    font-size: 50px;
+    font-weight: 600;
+    color: #352e28;
+    font-family: "Edu NSW ACT Cursive", cursive;
+    position: relative;
+}
+.Bookmarker h2::after{
+    position: absolute;
+    content: "";
+    left: 40%;
+   z-index: -1;
+    bottom: 0;
+    height: 35%;
+    width: 20%;
+    background-color: #ffc260;
+    transition: 0.5s ease-in-out;
+}
+.Bookmarker h2:hover::after{
+    height: 65%;
+}
+
+.main-titel h3,i{
+    font-size: 25px;
+    font-weight: 900;
+    background-image: linear-gradient(to right, rgb(228,62,59), #3ca55c);
+    background-clip:text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+} 
+button{
+    width: 150px;
+}
+
